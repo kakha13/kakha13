@@ -7,27 +7,9 @@ Welcome to my GitHub profile! I'm a passionate **Full-Stack Web Developer** with
 ## 🟨 My 2026 in Code
 
 <p align="center">
-  <img src="recap-2026/preview.gif" width="320" alt="Animated recap of 2026: 10,500+ GitHub contributions, 13 new App Store apps, 37 apps in the stores and 25 sites online">
-</p>
-
-<p align="center">
   <b>10,500+</b> contributions · <b>301</b> active days · <b>13</b> new App Store apps<br>
   <b>37</b> apps in the stores · <b>25</b> sites online
 </p>
-
-<details>
-<summary><b>Watch with sound (English)</b></summary>
-
-https://github.com/user-attachments/assets/ec4de65a-9939-45d7-8d61-3c7e26da6d99
-
-</details>
-
-<details>
-<summary><b>Watch with sound (ქართული)</b></summary>
-
-https://github.com/user-attachments/assets/1fcffa08-ac7a-4b58-b255-596bffd7d72f
-
-</details>
 
 <details>
 <summary><b>All 37 apps</b></summary>
