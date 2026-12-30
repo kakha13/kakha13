@@ -4,6 +4,101 @@ Welcome to my GitHub profile! I'm a passionate **Full-Stack Web Developer** with
 
 ---
 
+## 🟨 My 2026 in Code
+
+<p align="center">
+  <a href="recap-2026/recap-2026-en.mp4"><img src="recap-2026/preview.gif" width="320" alt="Animated recap of 2026: 10,500+ GitHub contributions, 13 new App Store apps, 37 apps in the stores and 25 sites online"></a>
+</p>
+
+<p align="center">
+  <b>10,500+</b> contributions · <b>301</b> active days · <b>13</b> new App Store apps<br>
+  <b>37</b> apps in the stores · <b>25</b> sites online
+</p>
+
+<p align="center">
+  Watch with sound: <a href="recap-2026/recap-2026-en.mp4">English</a> · <a href="recap-2026/recap-2026-ka.mp4">ქართული</a>
+</p>
+
+<details>
+<summary><b>All 37 apps</b></summary>
+
+| App | iOS | Android |
+|---|---|---|
+| Shortzly | [App Store](https://apps.apple.com/app/id6808577094) | [Google Play](https://play.google.com/store/apps/details?id=com.shortzly.app) |
+| Georgian MMA Championship (RKENA) | [App Store](https://apps.apple.com/app/id6817370192) | [Google Play](https://play.google.com/store/apps/details?id=ge.any.rkena) |
+| Space Telescope Tracker | [App Store](https://apps.apple.com/app/id1603876992) | [Google Play](https://play.google.com/store/apps/details?id=ge.any.jwstt) |
+| Seka21 - Seka 36, Svara, Bura |  | [Google Play](https://play.google.com/store/apps/details?id=com.seka21.app) |
+| CheapereSIM | [App Store](https://apps.apple.com/app/id6762049185) | [Google Play](https://play.google.com/store/apps/details?id=com.cheaperesim.mobile) |
+| Fitaio: AI Fitness Planner | [App Store](https://apps.apple.com/app/id6812716597) | [Google Play](https://play.google.com/store/apps/details?id=app.fitaio.mobile) |
+| Kickoff: Soccer | [App Store](https://apps.apple.com/app/id6783191264) | [Google Play](https://play.google.com/store/apps/details?id=com.kakha13.kickoff) |
+| Whisker Whack: Cat vs Aliens | [App Store](https://apps.apple.com/app/id6838912610) | [Google Play](https://play.google.com/store/apps/details?id=ge.any.whiskerwhack) |
+| Never Have I Ever: Multiplayer | [App Store](https://apps.apple.com/app/id6761686582) | [Google Play](https://play.google.com/store/apps/details?id=com.kakha13.neverhaveiever) |
+| Truth or Dare Play Online | [App Store](https://apps.apple.com/app/id1501353985) | [Google Play](https://play.google.com/store/apps/details?id=com.kakha13.beergame) |
+| Know Me? Online Game | [App Store](https://apps.apple.com/app/id6758292075) | [Google Play](https://play.google.com/store/apps/details?id=ge.any.knowme) |
+| 5 Second Rule Game | [App Store](https://apps.apple.com/app/id6758136627) | [Google Play](https://play.google.com/store/apps/details?id=ge.any.fivesecondrule) |
+| Put A Finger Down Online | [App Store](https://apps.apple.com/app/id6754837236) | [Google Play](https://play.google.com/store/apps/details?id=ge.any.putafingerdown) |
+| Never Ever Online Game |  | [Google Play](https://play.google.com/store/apps/details?id=ge.any.NeverHaveIEver) |
+| Word Game WordCity | [App Store](https://apps.apple.com/app/id6746412554) | [Google Play](https://play.google.com/store/apps/details?id=ge.any.wordcity) |
+| Viqtorina | [App Store](https://apps.apple.com/app/id1621952226) | [Google Play](https://play.google.com/store/apps/details?id=ge.any.quiz) |
+| Guess Georgian Word | [App Store](https://apps.apple.com/app/id1608790468) | [Google Play](https://play.google.com/store/apps/details?id=ge.wordle) |
+| Any Book - Georgian Books | [App Store](https://apps.apple.com/app/id6446055319) | [Google Play](https://play.google.com/store/apps/details?id=ge.any.book) |
+| Tinnitus Match: Ringing Relief | [App Store](https://apps.apple.com/app/id6762467114) |  |
+| Cryptale | [App Store](https://apps.apple.com/app/id6785843626) |  |
+| Purrfect Cat | [App Store](https://apps.apple.com/app/id6757106983) |  |
+| Tsiteli Ghilaki: Red Button | [App Store](https://apps.apple.com/app/id6851846904) |  |
+| COmeter | [App Store](https://apps.apple.com/app/id6670443641) | [Google Play](https://play.google.com/store/apps/details?id=ge.any.cometer) |
+| Hubble Space Telescope Tracker | [App Store](https://apps.apple.com/app/id6468819172) | [Google Play](https://play.google.com/store/apps/details?id=ge.any.hubble) |
+| COSMOSID | [App Store](https://apps.apple.com/app/id6756503889) |  |
+| Doli Pad | [App Store](https://apps.apple.com/app/id6748358633) |  |
+| KidsPhone Games | [App Store](https://apps.apple.com/app/id6464454235) |  |
+| Laris Kursi | [App Store](https://apps.apple.com/app/id6450497779) |  |
+| GG Star Reader | [App Store](https://apps.apple.com/app/id6443879535) |  |
+| Georgian Air Quality | [App Store](https://apps.apple.com/app/id1554751727) |  |
+| Georgian Megrelian Dictionary | [App Store](https://apps.apple.com/app/id1565204617) | [Google Play](https://play.google.com/store/apps/details?id=ge.any.qartulmegrulileqsikoni) |
+| Georgian Svan Dictionary |  | [Google Play](https://play.google.com/store/apps/details?id=ge.any.svanurileqsikoni) |
+| Medical Dictionary |  | [Google Play](https://play.google.com/store/apps/details?id=ge.any.MedicalDictionary) |
+| Learn Georgian Pro |  | [Google Play](https://play.google.com/store/apps/details?id=learngeorgian.any.ge) |
+| Falling Flags |  | [Google Play](https://play.google.com/store/apps/details?id=ge.any.fallingflags) |
+| SantaGo |  | [Google Play](https://play.google.com/store/apps/details?id=ge.any.santago) |
+| Gyma - Gym Partners |  | [Google Play](https://play.google.com/store/apps/details?id=com.qartvelo.gymo) |
+
+</details>
+
+<details>
+<summary><b>All 25 sites</b></summary>
+
+- [Shortzly](https://shortzly.com)
+- [CheapereSIM](https://cheaperesim.com)
+- [SEKA](https://seka21.com)
+- [RKENA](https://rkena.any.ge)
+- [Space Telescope](https://spacetelescope.app)
+- [James Webb Tracker](https://jameswebbtracker.com)
+- [Hubble Tracker](https://hubbletracker.com)
+- [Never Have I Ever Online](https://neverhaveiever.online)
+- [Truth or Dare](https://truthordareplay.com)
+- [5 Second Rule](https://5secondrule.online)
+- [Put a Finger Down](https://putafingerdown.online)
+- [k13.games](https://k13.games)
+- [Qalaqobana](https://qalaqobana.ge)
+- [Viqtorina](https://viqtorina.com)
+- [Fitaio](https://fitaio.app)
+- [Fanlane](https://myfancontrol.com)
+- [LocalDomain](https://getlocaldomain.com)
+- [What Does She Mean?](https://whatdoesshemean.app)
+- [Cryptale](https://cryptale.app)
+- [Jarimator](https://jarimator.app)
+- [Bebos Sakuchnao](https://bebossakuchnao.ge)
+- [Dedis Traki](https://dedistraki.ge)
+- [Gorillamingo](https://gorillamingo.kakha13.workers.dev)
+- [Qartvelo Ads](https://ads.qartvelo.com)
+- [Qartvelo Company](https://qartvelo.com)
+
+</details>
+
+<sub>Numbers as of December 30, 2026.</sub>
+
+---
+
 ## 🚀 About Me
 
 As a dedicated full-stack developer with a proven track record of delivering high-quality projects, I specialize in creating responsive, performant web applications. I'm committed to continuous learning and staying at the forefront of web technologies.
