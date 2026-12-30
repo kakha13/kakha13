@@ -7,7 +7,7 @@ Welcome to my GitHub profile! I'm a passionate **Full-Stack Web Developer** with
 ## 🟨 My 2026 in Code
 
 <p align="center">
-  <a href="https://github.com/user-attachments/assets/ec4de65a-9939-45d7-8d61-3c7e26da6d99"><img src="recap-2026/preview.gif" width="320" alt="Animated recap of 2026: 10,500+ GitHub contributions, 13 new App Store apps, 37 apps in the stores and 25 sites online"></a>
+  <img src="recap-2026/preview.gif" width="320" alt="Animated recap of 2026: 10,500+ GitHub contributions, 13 new App Store apps, 37 apps in the stores and 25 sites online">
 </p>
 
 <p align="center">
